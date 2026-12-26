@@ -193,7 +193,7 @@ server.port=8080
 
 ## 👨‍💻 Author
 
-**Your Name** - Computer Engineering Student
+**Gauri Surange** - Computer Engineering Student
 
 ## 📝 License
 
